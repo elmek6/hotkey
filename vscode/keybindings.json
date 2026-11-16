@@ -1,0 +1,14 @@
+// Entries to merge into the VS Code user keybindings.json
+// (%APPDATA%\Code\User\keybindings.json).
+// KeyPilot sends ^!F1 / ^!F2 for the "VSCode" profile shortcuts.
+[
+    {
+        "key": "ctrl+alt+f1",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Open Folder in Explorer"
+    },
+    {
+        "key": "ctrl+alt+f2",
+        "command": "workbench.action.reloadWindow"
+    }
+]

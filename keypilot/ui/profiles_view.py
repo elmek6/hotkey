@@ -134,7 +134,7 @@ class ProfilesView(QWidget):
             (
                 ("Aksiyon adi", self.action_name),
                 ("Aciklama", self.action_desc),
-                ("Kisayol", self.action_key),
+                ("Kisayol (del)", self.action_key),
             )
         ):
             action_form.addWidget(QLabel(label), row, 0)
